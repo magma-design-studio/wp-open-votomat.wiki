@@ -1,3 +1,1 @@
-All rights reserved
-
-© [magma design studio](https://magmadesignstudio.de)
+All rights reserved — © [magma design studio](https://magmadesignstudio.de)
